@@ -1,0 +1,29 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="376" height="150" viewBox="0 0 376 150" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Basketball court diagram" clip-path="url(#clip0_0_44)">
+<path id="Vector" d="M376 0H0V150H376V0Z" fill="url(#pattern0_0_44)"/>
+<g id="Group">
+<path id="Vector_3" d="M24 12H352C354.209 12 356 13.7909 356 16V134C356 136.209 354.209 138 352 138H24C21.7909 138 20 136.209 20 134V16C20 13.7909 21.7909 12 24 12Z" stroke-width="1.2" stroke="#4080B8"/>
+<path id="Vector_4" d="M188 12V138M20 51H75V99H20M356 51H301V99H356M20 28H43C55.4652 28 67.4198 32.9518 76.234 41.766C85.0482 50.5802 90 62.5348 90 75C90 87.4652 85.0482 99.4198 76.234 108.234C67.4198 117.048 55.4652 122 43 122H20M356 28H333C320.535 28 308.58 32.9518 299.766 41.766C290.952 50.5802 286 62.5348 286 75C286 87.4652 290.952 99.4198 299.766 108.234C308.58 117.048 320.535 122 333 122H356" stroke-width="1.2" stroke="#4080B8"/>
+<path id="Vector_5" d="M212 75C212 88.2548 201.255 99 188 99C174.745 99 164 88.2548 164 75C164 61.7452 174.745 51 188 51C201.255 51 212 61.7452 212 75Z" stroke-width="1.2" stroke="#4080B8"/>
+<path id="Vector_6" d="M99 75C99 88.2548 88.2548 99 75 99C61.7452 99 51 88.2548 51 75C51 61.7452 61.7452 51 75 51C88.2548 51 99 61.7452 99 75Z" stroke-width="1.2" stroke="#4080B8"/>
+<path id="Vector_7" d="M325 75C325 88.2548 314.255 99 301 99C287.745 99 277 88.2548 277 75C277 61.7452 287.745 51 301 51C314.255 51 325 61.7452 325 75Z" stroke-width="1.2" stroke="#4080B8"/>
+</g>
+<g id="Vector_8">
+<path d="M188 75H301Z" fill="black"/>
+<path d="M188 75H189.932M301 75H299.068M194.761 75H198.624M203.453 75H207.316M212.145 75H216.009M220.838 75H224.701M229.53 75H233.393M238.222 75H242.085M246.915 75H250.778M255.607 75H259.47M264.299 75H268.162M272.991 75H276.855M281.684 75H285.547M290.376 75H294.239" stroke-width="1.4" stroke="#FFC098"/>
+</g>
+<path id="Vector_9" d="M188 80C190.761 80 193 77.7614 193 75C193 72.2386 190.761 70 188 70C185.239 70 183 72.2386 183 75C183 77.7614 185.239 80 188 80Z" fill="#FFC098"/>
+<path id="Vector_10" d="M301 80C303.761 80 306 77.7614 306 75C306 72.2386 303.761 70 301 70C298.239 70 296 72.2386 296 75C296 77.7614 298.239 80 301 80Z" fill="#FFC098"/>
+</g>
+<defs>
+<clipPath id="clip0_0_44">
+<rect width="376" height="150" fill="white"/>
+</clipPath>
+<pattern id="pattern0_0_44" patternUnits="userSpaceOnUse" patternTransform="matrix(12 0 0 12 0 0)" preserveAspectRatio="none" viewBox="0 0 12 12" width="1" height="1">
+<g id="pattern0_0_44_inner">
+<g id="Frame">
+<path id="Vector_2" d="M2 2.8C2.44183 2.8 2.8 2.44183 2.8 2C2.8 1.55817 2.44183 1.2 2 1.2C1.55817 1.2 1.2 1.55817 1.2 2C1.2 2.44183 1.55817 2.8 2 2.8Z" fill="#344761"/>
+</g>
+</g>
+</pattern></defs>
+</svg>

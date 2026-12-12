@@ -1,0 +1,18 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model SavedMatchup {
+  id                  Int      @id @default(autoincrement())
+  title               String
+  teamAAbbreviation   String
+  teamAName           String
+  teamBAbbreviation   String
+  teamBName           String
+  createdAt           DateTime @default(now())
+}
