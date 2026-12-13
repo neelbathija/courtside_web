@@ -557,8 +557,11 @@ function App() {
 
       <footer>
         <div>
-          <span>CourtSide / NBA matchup explorer</span>
-          <span>ESPN data · 2026–27 regular season</span>
+          <div>
+            <span>CourtSide / NBA matchup explorer</span>
+            <span>ESPN data · 2026–27 regular season</span>
+          </div>
+          <p>CourtSide is for sports information and entertainment only. Statistics and past results are not betting advice and should not be used to guide wagering decisions.</p>
         </div>
       </footer>
     </div>
